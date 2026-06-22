@@ -1,0 +1,23 @@
+programa
+{
+	funcao real calculoDeEnergia(inteiro watt, real hora)
+	{
+	retorne((watt * hora) / 1000.0)	
+	}
+	
+	
+	funcao inicio ()
+	{
+	inteiro watt
+	real hora, consumo
+	
+	escreva("Digite a potencia da máquina (em watts): ")
+	leia(watt)
+	escreva("Digite o tempo que a máquina ficou ativa: ")
+	leia(hora)	
+	
+	consumo = calculoDeEnergia (watt, hora)
+	
+	escreva ("Consumo é: ", consumo)
+	}
+}

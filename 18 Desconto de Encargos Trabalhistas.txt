@@ -1,0 +1,19 @@
+programa
+{
+	funcao real descontoINSS(real salario)
+	{
+		retorne(salario * 0.11)
+	}
+	
+	funcao inicio ()
+	{
+	real salario, desconto
+	
+	escreva("Digite seu salário: ")
+	leia(salario)
+		
+	desconto = descontoINSS(salario)	
+	
+	escreva("O desconto no seu salário é: ", desconto)
+	}
+}

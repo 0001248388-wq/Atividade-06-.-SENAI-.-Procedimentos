@@ -1,0 +1,22 @@
+programa
+{
+	funcao real oEE(real tempoDisponivel, real tempoProduzindo)
+	{
+       retorne((tempoProduzindo/ tempoDisponivel) * 100)
+	}
+	
+	funcao inicio ()
+	{
+	real tempoProduzindo, tempoDisponivel, eficiencia
+	
+	 
+	escreva("Digite o tempo que a máquina ficou produzindo: ")
+	leia(tempoProduzindo)	
+    escreva("Digite o tempo que a máquina esteve disponível: ")
+    leia(tempoDisponivel)
+    
+    eficiencia = oEE(tempoDisponivel, tempoProduzindo)
+    
+    escreva("A eficiência é: ", eficiencia)
+	}
+}

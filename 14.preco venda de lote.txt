@@ -1,0 +1,21 @@
+programa
+{
+	funcao real margemDeLucro(real lucro, real custo)
+	{
+	retorne(custo * lucro)	
+	}
+	
+	funcao inicio ()
+	{
+	real lucro, custo
+	
+	escreva("Digite o custo total: ")
+	leia(custo)
+	escreva("Digite a margem de lucro: ")
+	leia(lucro)
+	
+	lucro = (lucro / 100) + 1
+
+	escreva("Custo total: ", margemDeLucro(lucro, custo))	
+	}
+}

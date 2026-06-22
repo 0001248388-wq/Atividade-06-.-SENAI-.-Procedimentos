@@ -1,0 +1,24 @@
+programa
+{
+	funcao cadeia classificarDimensao(real comprimento)
+	{
+		se(comprimento < 50.0){
+		retorne("Pequena.")	
+		}
+		senao se(comprimento >= 50.0 e comprimento < 100.0){
+		retorne("Média")	
+		}
+		senao{
+        retorne("Grande.")
+		}
+	}
+	funcao inicio ()
+	{
+	real comprimento
+	
+	escreva("Comprimento da chapa (em cm): ")
+	leia(comprimento )
+	
+	escreva(classificarDimensao(comprimento))	
+	}
+}
